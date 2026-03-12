@@ -1,0 +1,84 @@
+body{
+font-family:Arial;
+margin:0;
+background:#f4f7fb;
+color:#333;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+height:60px;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#0b3d5c;
+}
+
+.hero{
+height:500px;
+background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
+url("https://images.unsplash.com/photo-1466611653911-95081537e5b7");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+background:#0b3d5c;
+padding:12px 30px;
+color:white;
+text-decoration:none;
+border-radius:6px;
+}
+
+.section{
+padding:80px 10%;
+text-align:center;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:40px;
+}
+
+form input, form textarea{
+width:100%;
+padding:10px;
+margin-top:10px;
+}
+
+button{
+margin-top:15px;
+padding:10px 25px;
+background:#0b3d5c;
+color:white;
+border:none;
+}

@@ -1,0 +1,17 @@
+<svg width="260" height="90" viewBox="0 0 260 90" xmlns="http://www.w3.org/2000/svg">
+<style>
+.title{font-family:Arial; font-weight:bold; fill:#0b3d5c;}
+.subtitle{font-family:Arial; font-size:13px; fill:#555;}
+</style>
+<circle cx="45" cy="45" r="34" fill="#0b3d5c"/>
+<path d="M45 15 L50 45 L45 75 L40 45 Z" fill="white"/>
+<path d="M45 45 L70 35 L45 40 Z" fill="white"/>
+<path d="M45 45 L25 55 L45 50 Z" fill="white"/>
+<circle cx="45" cy="45" r="6" fill="white"/>
+<text x="95" y="40" class="title" font-size="22">
+M&E WIND
+</text>
+<text x="95" y="60" class="subtitle">
+Workers Consultancy
+</text>
+</svg>
